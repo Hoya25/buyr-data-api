@@ -1,0 +1,29 @@
+{
+  "name": "buyr-data-api",
+  "version": "1.0.0",
+  "description": "Buy'r Data API — Product ownership and transparency intelligence for AI agents",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "buyr",
+    "x402",
+    "base",
+    "usdc",
+    "ai-agents",
+    "transparency",
+    "product-data"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@x402/core": "^2.9.0",
+    "@x402/evm": "^2.9.0",
+    "@x402/express": "^2.9.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.0",
+    "express": "^5.2.1"
+  }
+}
